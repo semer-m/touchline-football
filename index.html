@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b17">
+  <title>Touchline | Football Community</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <!-- WELCOME SCREEN -->
+    <section class="screen welcome-screen active" id="welcomeScreen">
+      <div class="glow"></div>
+      <header class="brand"><span class="brand-mark">✓</span><span>TOUCHLINE</span></header>
+      <div class="welcome-art" aria-hidden="true">
+        <div class="pitch">
+          <div class="pitch-line vertical"></div><div class="pitch-line horizontal"></div>
+          <div class="center-circle"></div><div class="center-dot"></div>
+          <div class="football">⚽</div>
+        </div>
+      </div>
+      <div class="welcome-copy">
+        <p class="eyebrow">THE GAME. THE PEOPLE. THE MOMENT.</p>
+        <h1>Your football<br>world starts here.</h1>
+        <p class="muted">Follow clubs, catch matchday moments,<br>and connect with fans who get the game.</p>
+      </div>
+      <div class="welcome-actions">
+        <button class="primary-btn" data-go="signup">Create account <span>→</span></button>
+        <p class="switch-copy">Already have an account? <button class="text-btn" data-go="login">Log in</button></p>
+      </div>
+    </section>
+
+    <!-- LOGIN SCREEN -->
+    <section class="screen auth-screen" id="loginScreen">
+      <header class="brand"><span class="brand-mark">✓</span><span>TOUCHLINE</span></header>
+      <div class="auth-copy">
+        <p class="eyebrow">WELCOME BACK</p>
+        <h1>Good to see<br>you again.</h1>
+        <p class="muted">Log in and get back to the conversation.</p>
+      </div>
+      <form id="loginForm" class="auth-form">
+        <label for="loginEmail">Email address</label>
+        <input id="loginEmail" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <label for="loginPassword">Password</label>
+        <div class="password-wrap">
+          <input id="loginPassword" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+          <button type="button" class="show-password" data-toggle="loginPassword">Show</button>
+        </div>
+        <button type="button" class="forgot-btn" id="forgotPassword">Forgot password?</button>
+        <button class="primary-btn submit-btn" type="submit">Log in <span>→</span></button>
+      </form>
+      <div class="or-divider"><span></span>OR<span></span></div>
+      <button class="google-btn" type="button" data-google> <b class="google-g">G</b> Continue with Google</button>
+      <p class="switch-copy bottom-copy">New to Touchline? <button class="text-btn" data-go="signup">Create account</button></p>
+      <p class="legal">By continuing, you agree to our Terms &amp; Privacy Policy.</p>
+    </section>
+
+    <!-- SIGNUP SCREEN -->
+    <section class="screen auth-screen signup-screen" id="signupScreen">
+      <header class="brand"><span class="brand-mark">✓</span><span>TOUCHLINE</span></header>
+      <div class="auth-copy">
+        <p class="eyebrow">JOIN THE COMMUNITY</p>
+        <h1>Create your<br>account.</h1>
+        <p class="muted">One home for everything football.</p>
+      </div>
+      <form id="signupForm" class="auth-form">
+        <label for="signupName">Full name</label>
+        <input id="signupName" type="text" placeholder="Your name" autocomplete="name" required>
+        <label for="signupEmail">Email address</label>
+        <input id="signupEmail" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <label for="signupPassword">Password</label>
+        <div class="password-wrap">
+          <input id="signupPassword" type="password" placeholder="Create a password (8+ characters)" minlength="8" autocomplete="new-password" required>
+          <button type="button" class="show-password" data-toggle="signupPassword">Show</button>
+        </div>
+        <label class="terms-check"><input id="agreeTerms" type="checkbox" required> <span>I agree to the <a href="#terms">Terms of Service</a> and <a href="#privacy">Privacy Policy</a>.</span></label>
+        <button class="primary-btn submit-btn" type="submit">Create account <span>→</span></button>
+      </form>
+      <div class="or-divider"><span></span>OR<span></span></div>
+      <button class="google-btn" type="button" data-google><b class="google-g">G</b> Continue with Google</button>
+      <p class="switch-copy bottom-copy">Already a member? <button class="text-btn" data-go="login">Log in</button></p>
+    </section>
+
+    <!-- HOME SCREEN -->
+    <section class="screen home-screen" id="homeScreen">
+      <header class="home-hero">
+        <div class="home-top">
+          <div class="brand"><span class="brand-mark">✓</span><span>TOUCHLINE</span></div>
+          <div class="hero-actions">
+            <button class="icon-btn" id="searchBtn" aria-label="Search Touchline">⌕</button>
+            <button class="add-btn" id="newPostBtn" aria-label="Create a post">＋</button>
+          </div>
+        </div>
+        <p class="date-line" id="dateLine">YOUR MATCHDAY</p>
+        <h1>The beautiful<br>game, together.</h1>
+        <p class="muted">Your daily football briefing starts here.</p>
+        <div class="hero-pills"><span>LIVE THE GAME</span><span>SHARE THE PASSION</span><span>FIND YOUR PEOPLE</span></div>
+      </header>
+
+      <div class="home-content">
+        <div class="dashboard-view" id="dashboardView">
+          <div class="section-heading"><h2>Featured match</h2><button class="link-btn" data-tab="matches">ALL MATCHES →</button></div>
+          <article class="match-card">
+            <div class="match-tag">MATCHDAY SPOTLIGHT <span>•</span> FEATURED</div>
+            <div class="teams">
+              <div class="team"><div class="team-badge arsenal">A</div><strong>ARSENAL</strong></div>
+              <span class="versus">VS</span>
+              <div class="team"><div class="team-badge city">M</div><strong>MAN CITY</strong></div>
+            </div>
+            <p class="match-note">A classic rivalry. Pick your side and join the conversation.</p>
+          </article>
+
+          <div class="section-heading news-section-heading"><h2>From the Touchline desk</h2><button class="link-btn" data-tab="news">ALL STORIES →</button></div>
+          <div class="news-grid">
+            <article class="news-card">
+              <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=900&q=85" alt="Football stadium under bright floodlights" loading="lazy">
+              <div class="news-card-copy"><span class="story-category">MATCH CULTURE</span><h3>Why matchday feels bigger than 90 minutes</h3><p>The rituals, songs and shared memories that make football a community.</p><small>Touchline Features · 5 min read</small></div>
+            </article>
+            <article class="news-card">
+              <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=85" alt="Green football pitch with stadium seating" loading="lazy">
+              <div class="news-card-copy"><span class="story-category">THE TACTICAL BOARD</span><h3>Space, pressing and the art of winning the midfield</h3><p>A simple look at the details that can shape a team's performance.</p><small>Touchline Analysis · 4 min read</small></div>
+            </article>
+            <article class="news-card">
+              <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=900&q=85" alt="Football players competing for the ball" loading="lazy">
+              <div class="news-card-copy"><span class="story-category">GRASSROOTS</span><h3>The next generation deserves a bigger stage</h3><p>Local pitches are where confidence, friendships and future stars begin.</p><small>Community Stories · 6 min read</small></div>
+            </article>
+          </div>
+
+          <div class="section-heading feed-heading"><h2>What fans are saying</h2><button class="link-btn" data-tab="community">JOIN IN →</button></div>
+          <div class="feed-list" id="feedList">
+            <article class="feed-card"><div class="feed-icon">⚽</div><div><h3>The transfer talk is heating up</h3><p>Which position should your club strengthen first?</p><small>12 min ago · 248 comments</small></div></article>
+            <article class="feed-card"><div class="feed-icon star">★</div><div><h3>Who makes your all-time XI?</h3><p>Build your dream team and defend your choices.</p><small>1 hr ago · 96 comments</small></div></article>
+          </div>
+        </div>
+
+        <section class="tab-panel hidden" id="matchesPanel">
+          <div class="panel-title-row"><div><span class="story-category">THE FIXTURE LIST</span><h2>Matches</h2><p class="panel-intro">The games everyone's talking about.</p></div><span class="panel-ball">⚽</span></div>
+          <article class="fixture-card"><div class="fixture-date">FEATURED FIXTURE · DEMO</div><div class="fixture-teams"><b>ARSENAL</b><span>VS</span><b>MAN CITY</b></div><p>Match centre · Preview · Fan discussion</p></article>
+          <article class="fixture-card"><div class="fixture-date">WEEKEND WATCHLIST</div><div class="fixture-teams"><b>YOUR CLUB</b><span>VS</span><b>THE RIVALS</b></div><p>Add your favourite clubs to personalise this list.</p></article>
+          <p class="demo-note">Fixture examples are placeholders, not live schedules or confirmed kick-off times.</p>
+        </section>
+
+        <section class="tab-panel hidden" id="newsPanel">
+          <div class="panel-title-row"><div><span class="story-category">THE LATEST FROM OUR EDITORS</span><h2>Football stories</h2><p class="panel-intro">Ideas, analysis and conversations from across the game.</p></div><span class="panel-ball">📰</span></div>
+          <div class="news-grid news-page-grid">
+            <article class="news-card"><img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=900&q=85" alt="Stadium illuminated at night" loading="lazy"><div class="news-card-copy"><span class="story-category">MATCH CULTURE</span><h3>Why matchday feels bigger than 90 minutes</h3><p>Football is built on the moments supporters share before, during and after the final whistle.</p><small>Touchline Features · 5 min read</small></div></article>
+            <article class="news-card"><img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=85" alt="Football field seen from the stands" loading="lazy"><div class="news-card-copy"><span class="story-category">TACTICS</span><h3>How teams create space in crowded midfield areas</h3><p>Movement off the ball can be just as important as the pass itself.</p><small>Touchline Analysis · 4 min read</small></div></article>
+            <article class="news-card"><img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=900&q=85" alt="Footballers contesting possession" loading="lazy"><div class="news-card-copy"><span class="story-category">GRASSROOTS</span><h3>Every great football story starts somewhere</h3><p>Local clubs and community pitches help grow the game from the ground up.</p><small>Community Stories · 6 min read</small></div></article>
+            <article class="news-card"><img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=900&q=85" alt="Football on a stadium pitch" loading="lazy"><div class="news-card-copy"><span class="story-category">FAN VOICES</span><h3>What makes a football club feel like home?</h3><p>Supporters share the traditions and people that make their club special.</p><small>Fan Voices · 3 min read</small></div></article>
+          </div>
+          <p class="demo-note">These are sample editorial stories created for the website demo. They are not breaking news reports.</p>
+        </section>
+
+        <section class="tab-panel hidden" id="communityPanel">
+          <div class="panel-title-row"><div><span class="story-category">YOUR PEOPLE, YOUR GAME</span><h2>Community</h2><p class="panel-intro">A place for opinions, predictions and good football debates.</p></div><span class="panel-ball">💬</span></div>
+          <div class="community-banner"><img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1000&q=85" alt="Supporters' football stadium"><div><span>ONE GAME. MILLIONS OF STORIES.</span><h3>Every fan has a voice.</h3></div></div>
+          <div class="community-prompts"><article class="simple-panel">🔥 <b>Transfer window debate</b><span>What does your team need most: a striker, midfielder or defender?</span></article><article class="simple-panel">⭐ <b>Build your all-time XI</b><span>Pick your dream starting eleven and explain your choices.</span></article><article class="simple-panel">🌱 <b>Grassroots football</b><span>Share a story about the pitch where your love for football began.</span></article></div>
+          <button class="primary-btn community-post-btn" id="communityPostBtn">Start a conversation <span>→</span></button>
+        </section>
+
+        <section class="tab-panel hidden" id="aboutPanel">
+          <div class="about-hero"><img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1200&q=85" alt="Football pitch in a stadium"><div class="about-hero-overlay"><span>MORE THAN A GAME</span><h2>About Touchline</h2></div></div>
+          <div class="about-copy"><span class="story-category">OUR STORY</span><h2>Football brings us together.</h2><p>Touchline is a home for people who love football in all its forms: the big nights, the local pitches, the tactical debates and the friendships built around a shared passion.</p><p>We created this space to make it easier for supporters to follow the game, discover thoughtful stories and connect with fans who see football a little differently.</p></div>
+          <div class="values-grid"><article><span>⚽</span><h3>For the fans</h3><p>Supporters are at the heart of every conversation.</p></article><article><span>🌍</span><h3>For everyone</h3><p>Every club, every level and every background belongs.</p></article><article><span>🤝</span><h3>Respect the game</h3><p>Debate with passion. Treat people with respect.</p></article></div>
+          <div class="about-footer"><b>TOUCHLINE</b><p>The game. The people. The moment.</p><small>Demo concept website · Built for football fans</small></div>
+        </section>
+
+        <section class="tab-panel hidden" id="profilePanel"><h2>Your profile</h2><p class="panel-intro">Your Touchline account.</p><div class="profile-card"><div class="profile-avatar" id="profileInitial">T</div><div><b id="profileName">Touchline fan</b><p id="profileEmail">fan@example.com</p></div></div><button class="outline-btn" id="logoutBtn">Log out</button></section>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Main navigation">
+        <button class="nav-item selected" data-tab="home"><span>⌂</span>HOME</button>
+        <button class="nav-item" data-tab="matches"><span>⚽</span>MATCHES</button>
+        <button class="nav-item" data-tab="news"><span>▤</span>NEWS</button>
+        <button class="nav-item" data-tab="community"><span>☷</span>COMMUNITY</button>
+        <button class="nav-item" data-tab="about"><span>ⓘ</span>ABOUT</button>
+        <button class="nav-item" data-tab="profile"><span>♙</span>PROFILE</button>
+      </nav>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="postDialog">
+    <form method="dialog" class="dialog-close-row"><button class="close-dialog" aria-label="Close">×</button></form>
+    <h2>Create a post</h2>
+    <form id="postForm">
+      <label for="postText">What’s happening in football?</label>
+      <textarea id="postText" rows="4" maxlength="240" placeholder="Share your matchday thoughts..." required></textarea>
+      <button class="primary-btn" type="submit">Publish post →</button>
+    </form>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
